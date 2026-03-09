@@ -2,13 +2,13 @@
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge\&logo=c\&logoColor=white)
-![GCC](https://img.shields.io/badge/GCC-Compiler-orange?style=for-the-badge\&logo=gnu\&logoColor=white)
+![C](https://img.shields.io/badge/C-Programming-blue?style=for-the-badge&logo=c&logoColor=white)
+![GCC](https://img.shields.io/badge/GCC-Compiler-orange?style=for-the-badge&logo=gnu&logoColor=white)
 ![OS](https://img.shields.io/badge/Operating%20System-Concept-green?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-CPU%20Scheduling-purple?style=for-the-badge)
-![GitHub Repo stars](https://img.shields.io/github/stars/rajratan-rajput/cpu-scheduler?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/rajratan-rajput/cpu-scheduler?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/rajratan-rajput/cpu-scheduler?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/KhushbuChauhan-06/cpu-simulator?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/KhushbuChauhan-06/cpu-simulator?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/KhushbuChauhan-06/cpu-simulator?style=for-the-badge)
 
 </div>
 
@@ -31,24 +31,24 @@ It also visualizes execution order using a **Gantt Chart** and calculates import
 
 ## ✨ Features
 
-✔ Multiple CPU scheduling algorithms
-✔ Gantt Chart visualization
-✔ Dynamic process arrival handling
-✔ Preemptive scheduling support
-✔ Context switching simulation
-✔ Modular multi-file C architecture
+✔ Multiple CPU scheduling algorithms  
+✔ Gantt Chart visualization  
+✔ Dynamic process arrival handling  
+✔ Preemptive scheduling support  
+✔ Context switching simulation  
+✔ Modular multi-file C architecture  
 
 ---
 
 ## 🧠 Scheduling Algorithms Implemented
 
-| Algorithm                 | Description                                |
-| ------------------------- | ------------------------------------------ |
-| 🚦 **FCFS**               | Processes execute in the order they arrive |
-| ⚡ **SJF**                 | Shortest job executes first                |
-| 🔁 **Round Robin**        | Each process gets fixed time quantum       |
-| ⭐ **Priority Scheduling** | Processes scheduled by priority            |
-| ⏳ **SRTF**                | Preemptive shortest remaining time first   |
+| Algorithm | Description |
+|-----------|------------|
+| 🚦 **FCFS** | Processes execute in the order they arrive |
+| ⚡ **SJF** | Shortest job executes first |
+| 🔁 **Round Robin** | Each process gets fixed time quantum |
+| ⭐ **Priority Scheduling** | Processes scheduled by priority |
+| ⏳ **SRTF** | Preemptive shortest remaining time first |
 
 ---
 
@@ -79,28 +79,28 @@ cpu-scheduler/
 
 Each process is represented using a **PCB structure** which stores essential process information:
 
-* 🆔 Process ID
-* ⏳ Arrival Time
-* ⚙️ Burst Time
-* 🔁 Remaining Time
-* ⭐ Priority
-* ▶ Start Time
-* ✅ Completion Time
-* ⏱ Waiting Time
-* 📊 Turnaround Time
+* 🆔 Process ID  
+* ⏳ Arrival Time  
+* ⚙️ Burst Time  
+* 🔁 Remaining Time  
+* ⭐ Priority  
+* ▶ Start Time  
+* ✅ Completion Time  
+* ⏱ Waiting Time  
+* 📊 Turnaround Time  
 
 ---
 
 ## 📥 Clone This Repository
 
 ```bash
-git clone https://github.com/rajratan-rajput/cpu-scheduler.git
+git clone https://github.com/KhushbuChauhan-06/cpu-simulator.git
 ```
 
 Move into the project folder:
 
 ```bash
-cd cpu-scheduler
+cd cpu-simulator
 ```
 
 ---
@@ -173,15 +173,15 @@ Potential extensions to make the simulator more powerful:
 
 ---
 
-## 👨‍💻 Author
+## 👩‍💻 Author
 
-**Raj Rajput**
+**Khushbu Chauhan**
 
-Computer Science Student
-Interested in **Operating Systems, Systems Programming, and Low-Level Development**
+Computer Science Graduate  
+Interested in **Operating Systems, Systems Programming, and Performance Engineering**
 
-GitHub:
-https://github.com/rajratan-rajput
+GitHub:  
+https://github.com/KhushbuChauhan-06
 
 ---
 
